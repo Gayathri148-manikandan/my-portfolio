@@ -30,7 +30,7 @@ const Contact = () => {
                         </p>
 
                         <a
-                            href="mailto:srohulrayedward@gmail.com"
+                            href="mailto:gayathrimanikandan148@gmail.com"
                             className="inline-flex items-center justify-between w-full max-w-sm px-8 py-6 bg-primary text-black font-black uppercase tracking-[0.2em] text-[12px] hover:bg-white hover:shadow-[0_0_30px_rgba(0,229,255,0.8)] neon-border transition-all duration-300 cursor-none group rounded"
                         >
                             Transmit Signal
@@ -40,13 +40,15 @@ const Contact = () => {
 
                     <div className="w-full md:w-1/2 flex flex-col items-start md:items-end justify-between h-full space-y-8 md:space-y-16">
                         {[
-                            { icon: <Github size={24} strokeWidth={1} />, href: "https://github.com/Hashcat07", name: "GitHub", handle: "Hashcat07" },
-                            { icon: <Linkedin size={24} strokeWidth={1} />, href: "https://www.linkedin.com/in/rohul-ray-edward-s-b40720293", name: "LinkedIn", handle: "Rohul Ray Edward S" },
-                            { icon: <Mail size={24} strokeWidth={1} />, href: "mailto:srohulrayedward@gmail.com", name: "Email", handle: "srohulrayedward" },
+                            { icon: <Github size={24} strokeWidth={1} />, href: "https://github.com/Gayathri148-manikandan", name: "GitHub", handle: "Gayathri148-manikandan" },
+                            { icon: <Linkedin size={24} strokeWidth={1} />, href: "https://www.linkedin.com/in/gayathri-manikandan-5a6583300", name: "LinkedIn", handle: "gayathri-manikandan-5a6583300" },
+                            { icon: <Mail size={24} strokeWidth={1} />, href: "mailto:gayathrimanikandan148@gmail.com", name: "Email", handle: "gayathrimanikandan148" },
                         ].map((social, idx) => (
                             <motion.a
                                 key={idx}
                                 href={social.href}
+                                target="_blank"
+                                rel="noopener noreferrer"
                                 className="flex items-center gap-8 group cursor-none w-full justify-start md:justify-end border-b border-primary/20 pb-8 hover:border-primary transition-colors"
                             >
                                 <div className="text-left md:text-right hidden sm:block">

@@ -13,7 +13,7 @@ const Footer = () => {
 
                 <div className="order-2 md:order-1 flex flex-col items-center md:items-start gap-4">
                     <p className="text-white font-black uppercase tracking-[0.5em] text-xl leading-none">
-                        RO<span className="text-primary">HUL</span>
+                        GAYA<span className="text-primary">THRI</span>
                     </p>
                     <div className="flex items-center gap-4 text-gray-600 font-mono text-[10px] uppercase tracking-[0.2em]">
                         <span>© {new Date().getFullYear()}</span>

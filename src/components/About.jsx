@@ -36,7 +36,7 @@ const About = () => {
                             <div className="h-[1px] w-full bg-white/10 my-6"></div>
                             <div className="flex justify-between items-center text-xs font-mono uppercase tracking-widest text-gray-500">
                                 <span>Location</span>
-                                <span className="text-white font-bold">Remote</span>
+                                <span className="text-white font-bold">Open to Remote (Flexible Location)</span>
                             </div>
                             <div className="h-[1px] w-full bg-white/10 mt-6"></div>
                         </div>
@@ -45,19 +45,19 @@ const About = () => {
                     {/* Right Column: Bio */}
                     <div className="w-full md:w-2/3 md:pl-12 lg:pl-24">
                         <p className="text-gray-300 text-xl md:text-2xl font-normal leading-relaxed mb-8">
-                            I have a strong foundation in algorithms, data structures, and computational theory, with a keen interest in building reliable software systems.
+                            Motivated Computer Science and Business Systems student with a strong foundation in web development and JavaScript frameworks, specializing in <span className="text-primary font-medium">Java</span> and React Native.
                         </p>
 
                         <p className="text-gray-400 text-lg md:text-xl leading-relaxed font-light">
-                            I am eager to apply and expand my skills in <span className="text-primary font-medium">Java</span>, <span className="text-primary font-medium">SQL</span>, and modern <span className="text-secondary font-medium">MERN stack</span> technologies. I focus on writing clean, maintainable code and developing solutions that are both efficient and practical. I am committed to learning continuously and improving through hands-on projects and real-world challenges.
+                            Passionate about building responsive, user-friendly web and mobile applications and continuously learning modern frontend technologies. Skilled in problem-solving, logical thinking, and teamwork, with a keen interest in full-stack and application development.
                         </p>
 
                         <div className="mt-16 grid grid-cols-2 lg:grid-cols-4 gap-[1px] bg-white/10 border border-white/10">
                             {[
-                                { label: 'Role', value: 'Software Eng.' },
-                                { label: 'Backend', value: 'Java / Node' },
-                                { label: 'Frontend', value: 'React' },
-                                { label: 'Database', value: 'SQL / Mongo' },
+                                { label: 'Role', value: 'Web Dev' },
+                                { label: 'Frontend', value: 'React / HTML / CSS' },
+                                { label: 'Backend', value: 'Java / C' },
+                                { label: 'Database', value: 'MySQL' },
                             ].map((stat, idx) => (
                                 <Card key={idx} className="bg-black border border-transparent rounded-none flex flex-col justify-center transition-all duration-500 group cursor-none hover:bg-black neon-border">
                                     <CardContent className="p-6">

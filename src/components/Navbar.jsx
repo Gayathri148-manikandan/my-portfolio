@@ -7,6 +7,7 @@ const navLinks = [
     { name: 'Origin', href: '#about' },
     { name: 'Tooling', href: '#skills' },
     { name: 'Works', href: '#projects' },
+    { name: 'Journey', href: '#experience' },
     { name: 'Contact', href: '#contact' },
 ];
 
@@ -38,7 +39,7 @@ const Navbar = () => {
 
                 {/* Brand */}
                 <a href="#home" onClick={(e) => handleClick(e, '#home')} className="text-xl font-black tracking-[0.4em] text-white hover:text-primary transition-colors uppercase cursor-none">
-                    RO<span className="text-primary">HUL</span>
+                    GAYA<span className="text-primary">THRI</span>
                 </a>
 
                 {/* Desktop Nav */}

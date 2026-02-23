@@ -30,14 +30,14 @@ const Hero = () => {
 
                     {/* Main Name Heading (Hyper-minimalist) */}
                     <h1 className="text-5xl md:text-7xl lg:text-8xl font-black text-white mb-6 leading-tight uppercase relative z-10">
-                        ROHUL RAY EDWARD S <br />
+                        GAYATHRI M <br />
                         <span className="text-4xl md:text-6xl lg:text-7xl text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-blue-500 to-cyan-400 drop-shadow-[0_0_30px_rgba(59,130,246,0.6)] block mt-4 pb-4">
                             SOFTWARE ENGINEER
                         </span>
                     </h1>
 
                     <h2 className="text-base md:text-xl text-gray-300 mt-6 mb-12 max-w-3xl mx-auto leading-relaxed font-medium">
-                        A full-stack software engineer focused on architecting robust backend systems using <span className="text-primary font-bold">Java & SQL</span>, whilst developing dynamic, high-performance web applications with the <span className="text-secondary font-bold">MERN</span> stack.
+                        A <span className="text-secondary font-bold">Computer Science</span> student and passionate <span className="text-primary font-bold">Java and Front-End Developer</span>, specializing in building responsive, high-performance web and mobile applications using <span className="text-primary font-bold">React & React Native</span>.
                     </h2>
 
                     <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6 mt-4 w-full sm:w-auto">

@@ -4,14 +4,14 @@ import { Layout, Server, Database, Code2, Globe, Cpu, Smartphone, Cloud } from '
 import { Card, CardContent } from '@/components/ui/card';
 
 const skills = [
-    { name: 'Java', icon: <Cpu /> },
-    { name: 'Node.js', icon: <Server /> },
-    { name: 'React', icon: <Layout /> },
-    { name: 'Express', icon: <Globe /> },
-    { name: 'MongoDB', icon: <Database /> },
-    { name: 'SQL', icon: <Database /> },
+    { name: 'HTML', icon: <Globe /> },
+    { name: 'CSS', icon: <Layout /> },
     { name: 'JavaScript', icon: <Code2 /> },
-    { name: 'Architecture', icon: <Cloud /> },
+    { name: 'React.js', icon: <Code2 /> },
+    { name: 'React Native', icon: <Smartphone /> },
+    { name: 'Java', icon: <Cpu /> },
+    { name: 'C', icon: <Server /> },
+    { name: 'MySQL', icon: <Database /> },
 ];
 
 const containerVariants = {

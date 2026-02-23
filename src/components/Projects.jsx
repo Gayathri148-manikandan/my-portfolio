@@ -7,11 +7,11 @@ import { Button } from '@/components/ui/button';
 
 const projects = [
     {
-        title: 'ExpenseIQ',
-        description: 'A humanized personal finance tracker prioritizing premium UX and data privacy. Features smart dashboards and interactive analytics.',
+        title: 'web',
+        description: 'A web development project repository hosted on GitHub.',
         image: 'bg-zinc-900',
-        tags: ['React', 'Vite', 'Recharts', 'Lucide'],
-        link: 'https://github.com/Hashcat07/ExpenseIQ',
+        tags: ['HTML', 'Web Development'],
+        link: 'https://github.com/Gayathri148-manikandan/web',
         visual: (
             <svg viewBox="0 0 240 180" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-full h-full object-contain p-4 max-h-52">
                 {/* Diamond/Gem Shape */}
@@ -30,92 +30,6 @@ const projects = [
 
                 {/* Label */}
                 <text x="120" y="165" textAnchor="middle" fill="rgba(255,255,255,0.3)" fontSize="8" fontFamily="monospace" letterSpacing="2">HUMANIZED FINANCE</text>
-            </svg>
-        ),
-    },
-    {
-        title: 'AttendTrack',
-        description: 'A complete rewrite of the college attendance analyser, migrating from Vanilla JS to a modern React 18, Vite, and Tailwind CSS tech stack.',
-        image: 'bg-zinc-950',
-        tags: ['React', 'shadcn/ui', 'Vite', 'Tailwind CSS'],
-        link: 'https://github.com/Hashcat07/AttendTrack',
-        visual: (
-            <svg viewBox="0 0 240 180" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-full h-full object-contain p-4 max-h-52">
-                {/* Background Dashboard */}
-                <rect x="20" y="20" width="200" height="140" rx="8" fill="#000000" stroke="rgba(168,85,247,0.3)" strokeWidth="1.5" />
-                <rect x="20" y="20" width="200" height="25" rx="8" fill="rgba(168,85,247,0.1)" />
-                <circle cx="35" cy="32" r="4" fill="rgba(168,85,247,0.4)" />
-                <circle cx="48" cy="32" r="4" fill="rgba(168,85,247,0.4)" />
-                {/* Donut Chart */}
-                <circle cx="70" cy="90" r="30" stroke="rgba(255,255,255,0.05)" strokeWidth="8" />
-                <circle cx="70" cy="90" r="30" stroke="#22c55e" strokeWidth="8" strokeDasharray="188.5" strokeDashoffset="40" strokeLinecap="round" />
-                <circle cx="70" cy="90" r="30" stroke="#ef4444" strokeWidth="8" strokeDasharray="188.5" strokeDashoffset="160" strokeLinecap="round" />
-                <text x="70" y="93" textAnchor="middle" fill="#22c55e" fontSize="12" fontWeight="bold">80%</text>
-                {/* Grid / Bar Chart area */}
-                <rect x="120" y="60" width="80" height="15" rx="2" fill="rgba(168,85,247,0.2)" />
-                <rect x="120" y="85" width="80" height="15" rx="2" fill="rgba(34,197,94,0.2)" />
-                <rect x="120" y="110" width="60" height="15" rx="2" fill="rgba(239,68,68,0.2)" />
-                <rect x="185" y="110" width="15" height="15" rx="2" fill="rgba(255,255,255,0.1)" />
-                {/* Label */}
-                <text x="120" y="150" textAnchor="middle" fill="rgba(168,85,247,0.5)" fontSize="8" fontFamily="monospace" letterSpacing="2">ATTENDANCE ANALYSER</text>
-            </svg>
-        ),
-    },
-    {
-        title: 'Music System',
-        description: 'An interactive audio streaming and management platform built using modern web frameworks and backend services.',
-        image: 'bg-zinc-900',
-        tags: ['React', 'Firebase', 'JavaScript', 'HTML'],
-        link: 'https://github.com/Hashcat07/Music-System',
-        visual: (
-            <svg viewBox="0 0 240 180" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-full h-full object-contain p-4 max-h-52">
-                {/* Background rings */}
-                <circle cx="120" cy="90" r="70" stroke="rgba(0,229,255,0.08)" strokeWidth="1" />
-                <circle cx="120" cy="90" r="50" stroke="rgba(0,229,255,0.12)" strokeWidth="1" />
-                <circle cx="120" cy="90" r="30" stroke="rgba(0,229,255,0.18)" strokeWidth="1" />
-                {/* Vinyl record */}
-                <circle cx="120" cy="90" r="65" fill="#0a0a0a" stroke="rgba(0,229,255,0.3)" strokeWidth="1.5" />
-                <circle cx="120" cy="90" r="18" fill="rgba(0,229,255,0.15)" stroke="rgba(0,229,255,0.6)" strokeWidth="1.5" />
-                <circle cx="120" cy="90" r="5" fill="#00e5ff" />
-                {/* Grooves */}
-                {[40, 48, 56].map(r => <circle key={r} cx="120" cy="90" r={r} stroke="rgba(255,255,255,0.04)" strokeWidth="1" />)}
-                {/* Sound bars on the right */}
-                {[0, 1, 2, 3, 4].map((i) => (
-                    <rect key={i} x={195 + i * 8} y={90 - (i % 2 === 0 ? 30 : 18)} width="5" height={i % 2 === 0 ? 60 : 36} rx="2.5" fill="rgba(0,229,255,0.6)" />
-                ))}
-                {/* Play label */}
-                <text x="120" y="160" textAnchor="middle" fill="rgba(0,229,255,0.4)" fontSize="9" fontFamily="monospace" letterSpacing="3">PLAYING</text>
-            </svg>
-        ),
-    },
-    {
-        title: 'Weather Dashboard',
-        description: 'A dynamic forecasting tool that fetches and visualizes real-time climate data for any given global city.',
-        image: 'bg-zinc-950',
-        tags: ['HTML', 'CSS', 'JavaScript', 'Visual Crossing API'],
-        link: 'https://github.com/Hashcat07/Weather-App',
-        visual: (
-            <svg viewBox="0 0 240 180" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-full h-full object-contain p-4 max-h-52">
-                {/* Sun glow */}
-                <circle cx="170" cy="55" r="40" fill="rgba(0,229,255,0.04)" />
-                <circle cx="170" cy="55" r="28" fill="rgba(0,229,255,0.08)" />
-                <circle cx="170" cy="55" r="18" fill="rgba(0,229,255,0.2)" stroke="rgba(0,229,255,0.6)" strokeWidth="1.5" />
-                {/* Sun rays */}
-                {[0, 45, 90, 135, 180, 225, 270, 315].map((deg, i) => {
-                    const rad = (deg * Math.PI) / 180;
-                    return <line key={i} x1={170 + Math.cos(rad) * 22} y1={55 + Math.sin(rad) * 22} x2={170 + Math.cos(rad) * 32} y2={55 + Math.sin(rad) * 32} stroke="rgba(0,229,255,0.5)" strokeWidth="1.5" strokeLinecap="round" />;
-                })}
-                {/* Cloud */}
-                <ellipse cx="100" cy="95" rx="48" ry="22" fill="#111" stroke="rgba(0,229,255,0.4)" strokeWidth="1.5" />
-                <ellipse cx="80" cy="88" rx="28" ry="20" fill="#111" stroke="rgba(0,229,255,0.3)" strokeWidth="1.5" />
-                <ellipse cx="122" cy="88" rx="24" ry="17" fill="#111" stroke="rgba(0,229,255,0.35)" strokeWidth="1.5" />
-                {/* Rain drops */}
-                {[85, 100, 115, 92, 108].map((x, i) => (
-                    <line key={i} x1={x} y1={118 + i * 2} x2={x - 4} y2={130 + i * 2} stroke="rgba(0,229,255,0.5)" strokeWidth="1.5" strokeLinecap="round" />
-                ))}
-                {/* Temp readout */}
-                <text x="50" y="50" fill="rgba(0,229,255,0.7)" fontSize="22" fontWeight="bold" fontFamily="monospace">28°C</text>
-                <text x="40" y="163" fill="rgba(0,229,255,0.35)" fontSize="8" fontFamily="monospace" letterSpacing="2">VISUAL CROSSING API</text>
             </svg>
         ),
     }
@@ -157,7 +71,7 @@ const Projects = () => {
                     </div>
 
                     <motion.a
-                        href="https://github.com/Hashcat07?tab=repositories"
+                        href="https://github.com/Gayathri148-manikandan?tab=repositories"
                         target="_blank"
                         rel="noopener noreferrer"
                         initial={{ opacity: 0 }}
